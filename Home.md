@@ -1,6 +1,6 @@
 # IBM - Data Science - Capstone Project
 
-##  1.Introduction/Business Problem 
+##  1. Introduction/Business Problem 
 
 The utility of this project is explained here.
 
@@ -32,7 +32,7 @@ When you apply this project to at least two different cities clustering will be 
 Ideally you would put into your set of cities one city that you know well, in this way your extra knowledge of the city will help you understand how good is the algorithm and also understand what kind of neighborhood is in the same cluster label in other cities. 
 
 
-## 2.Data
+## 2. Data
 
 ** What data will we use? **
 
@@ -101,9 +101,7 @@ Then the most frequent venues are found for each neighborhood, data can look lik
 * `3                            Bar  0.17`
 * `4  Paper / Office Supplies Store  0.00`
 
-
-
-** Tuning of the algorithm **
+## 2.1 Tuning of the algorithm 
 
 ### Tuning 1
 
@@ -121,7 +119,7 @@ k=[5-12]
 
 The reason of not so many venue categories is that there are a few categories that take most of percentage.
 
-### 2.1.Tuning 2
+### Tuning 2
 
 The pure Foursquare categories are too fragmented differentiating all kind of different restaurants,
 that is not helpful in my opinion because we would not differentiate in practice neighborhoods based on the type of cusine normally.
