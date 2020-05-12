@@ -1,5 +1,6 @@
 # IBM - Data Science - Capstone Project
-## Project Discussion - May 2020
+
+##  Introduction/Business Problem 
 
 The utility of this project is explained here.
 
@@ -62,6 +63,7 @@ So for the Cities of Madrid and Barcelona I have removed them.
 Spanish cities are full of bars and restaurants in each and every neighborhood. and supermarket as well, this might be common to many more cities.
 
 
+## Data
 
 ** What data will we use? **
 
