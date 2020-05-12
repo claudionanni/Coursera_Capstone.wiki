@@ -34,7 +34,7 @@ Ideally you would put into your set of cities one city that you know well, in th
 
 ## 2. Data
 
-** What data will we use? **
+**What data will we use?**
 
 ### Neighborhood names
 
@@ -132,4 +132,20 @@ I have noticed that: Bar, Restaurant, Supermarket are omnipresent, they are in t
 So for the Cities of Madrid and Barcelona I have removed them.
 Spanish cities are full of bars and restaurants in each and every neighborhood. and supermarket as well, this might be common to many more cities.
 
+
+## 2.2 Example of clustered neighborhoods
+
+* `51	BARCELONA | Antiga Esquerra de l'Eixample	Hotel	Sport	Bakery	Garden	Transport	Gourmet Shop	Lounge	Diner`
+* `55	BARCELONA | la Dreta de l Eixample	Hotel	Plaza	Bookstore	Sport	Beauty Salon	Record Shop	Clothing Store	Boutique`
+* `62	BARCELONA | la Nova Esquerra de l Eixample	Hotel	Scenic Lookout	Liquor Store	Bakery	Cosmetics Shop	Bookstore	Sport	Beer`
+* `64	BARCELONA | la Sagrada Família	Hotel	Plaza	Bakery	Historic Site	Beer	Dance Studio	Market	Irish Pub`
+* `72	BARCELONA | la Vila Olímpica del Poblenou	Hotel	Nightclub	Lounge	Sport	Plaza	Bakery	Concert Hall	Beach`
+* `74	BARCELONA | les Corts	Hotel	Bakery	Sport	Diner	Garden	Transport	Plaza	Art`
+* `75	BARCELONA | les Tres Torres	Hotel	Sport	Gourmet Shop	Doctor's Office	Transport	Hot Dog Joint	Multiplex	Bakery`
+* `77	MADRID | Embajadores	Hotel	Theater	Art	Plaza	Bookstore	Market	Liquor Store	Sport`
+* `78	MADRID | Cortes	Hotel	Art	Plaza	Theater	Jazz Club	Pub	Clothing Store	Market`
+* `79	MADRID | Justicia	Hotel	Bakery	Bookstore	Art	Flower Shop	Beer	Plaza	Nightclub`
+* `80	MADRID | Universidad	Bookstore	Hotel	Plaza	Art	Theater	Bakery	Miscellaneous Shop	Diner`
+* `81	MADRID | Sol	Hotel	Plaza	Art	Gourmet Shop	Cosmetics Shop	Theater	Department Store	Casino`
+* `88	MADRID | Atocha	Hotel	Art	Transport	Bakery	Beer	Sport	Concert Hall	Platform`
 
