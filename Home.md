@@ -63,11 +63,89 @@ Spanish cities are full of bars and restaurants in each and every neighborhood. 
 
 
 
+** What data will we use? **
+
+### Neighborhood names
+
+I used the official Spanish Government portal.
+For barcelona I use the api directly, for madrid the data is a cumbersome xls file so I downloaded it, cleaned and uploaded to my github.
+
+The data looks like:
+`Baró de Viver`
+`Bon Pastor`
+`Can Baró`
+`Can Peguera`
+`Canyelles`
+`Ciutat Meridiana`
+`Diagonal Mar i el Front Marítim del Poblenou`
+`Fort Pienc`
+`Horta`
+`Hostafrancs`
+`Les Roquetes`
+
+### Location
+
+geopy geocoder is used for the coordinates
+
+Data looks like:
+
+`	Neighborhood	Latitude	Longitude`
+`0	Palacio	       40.415129	-3.715618`
+`1	Embajadores	40.409681	-3.701644`
+`2	Cortes	       40.414779	-3.697584`
+`3	Justicia	40.423957	-3.695747`
+`4	Universidad	40.425409	-3.705989`
 
 
+### Venues info
+
+Foursquare API is used to find the venue around each neighborhood
+
+Then the most frequent venues are found for each neighborhood, data can look like:
+
+`----Antiga Esquerra de l'Eixample----`
+         `venue  freq`
+`0   Restaurant  0.35`
+`1          Bar  0.14`
+`2  Supermarket  0.13`
+`3        Hotel  0.08`
+`4    Fast Food  0.07`
 
 
+`----Baró de Viver----`
+              `venue  freq`
+`0        Restaurant  0.27`
+`1       Supermarket  0.18`
+`2  Toy / Game Store  0.09`
+`3         Fast Food  0.09`
+`4         Pet Store  0.09`
 
+
+`----Bon Pastor----`
+                           `venue  freq`
+`0                     Restaurant  0.50`
+`1                    Supermarket  0.17`
+`2             Athletics & Sports  0.17`
+`3                            Bar  0.17`
+`4  Paper / Office Supplies Store  0.00`
+
+
+`----Camp d'en Grassot----`
+         `venue  freq`
+`0   Restaurant  0.44`
+`1          Bar  0.10`
+`2  Supermarket  0.06`
+`3       Bakery  0.06`
+`4      Theater  0.05`
+
+
+`----Camp de l'Arpa----`
+         `venue  freq`
+`0   Restaurant  0.53`
+`1    Fast Food  0.11`
+`2  Supermarket  0.08`
+`3       Bakery  0.08`
+`4        Hotel  0.06`
 
 
 
