@@ -149,3 +149,10 @@ Spanish cities are full of bars and restaurants in each and every neighborhood. 
 * `81	MADRID | Sol	Hotel	Plaza	Art	Gourmet Shop	Cosmetics Shop	Theater	Department Store	Casino`
 * `88	MADRID | Atocha	Hotel	Art	Transport	Bakery	Beer	Sport	Concert Hall	Platform`
 
+
+I know very well Barcelona and I like the above Neighborhoods, so I'd expect the ones from Madrid to be of my liking.
+
+## 3. Considerations
+
+More data apart from venues could be considered and surely can be added to the algorithm, so even if this is not yet a refined project the ideas stands and can be used for a larger project, it only needs extra info to be evaluated and eventually added to the neighborhoods.
+
