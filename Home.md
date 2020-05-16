@@ -184,19 +184,37 @@ It's not difficult to see that such categories 'flatten' the results by making n
 ### 4.1 Cross-City Clustering and Neighborhood similarities
 
 The outcome of the final clustering shows a map and a list of cluster labels where neighborhoods from different cities are grouped together.
-Altoghoug the algorithm can be improved and the results are possibly not always accurate, it's exciting to have an idea of what neighborhoods could be good to live in or visit based on a starting known city.
- 
-> CLUSTER LABEL: 3
-> Neighborhood	1st Most Common Venue	2nd Most Common Venue	3rd Most Common Venue
-> 5	BARCELONA | Ciutat Meridiana	Transport	Plaza	Pharmacy
-> 31	BARCELONA | Vallbona	Transport	Sport	Doctor's Office
-> 67	BARCELONA | la Teixonera	Transport	Sport	Stadium
-> 124	MADRID | Valverde	Transport	Bakery	Women's Store
-> 126	MADRID | El Goloso	Transport	Women's Store	Doctor's Office
-> 139	MADRID | Cuatro Vientos	Transport	Sport	Park
-> 158	MADRID | Palomeras Sureste	Transport	Women's Store	Doctor's Office
-> 164	MADRID | Media Legua	Transport	Sport	Big Box Store
-> 182	MADRID | Villaverde	Transport	Park	Electronics Store
-> 183	MADRID | San Cristóbal	Transport	Sport	Doctor's Office
-> 185	MADRID | Los Rosales	Transport	Track Stadium	Women's Store
-> 196	MADRID | Amposta	Music Venue	Transport	Park
+Altoghough the algorithm can be improved and the results are possibly not always accurate, it's exciting to have an idea of what neighborhoods could be good to live in or visit based on a starting known city.
+
+As pure example we look at the CLUSTER LABEL 3 obtained with K=10, NumTopVenues=10, No categories excluded:
+
+`CLUSTER LABEL: 3`
+`Neighborhood	1st Most Common Venue	2nd Most Common Venue	3rd Most Common Venue`
+`5	BARCELONA | Ciutat Meridiana	Transport	Plaza	Pharmacy`
+`31	BARCELONA | Vallbona	Transport	Sport	Doctor's Office`
+`67	BARCELONA | la Teixonera	Transport	Sport	Stadium`
+`124	MADRID | Valverde	Transport	Bakery	Women's Store`
+`126	MADRID | El Goloso	Transport	Women's Store	Doctor's Office`
+`139	MADRID | Cuatro Vientos	Transport	Sport	Park`
+`158	MADRID | Palomeras Sureste	Transport	Women's Store	Doctor's Office`
+`164	MADRID | Media Legua	Transport	Sport	Big Box Store`
+`182	MADRID | Villaverde	Transport	Park	Electronics Store`
+`183	MADRID | San Cristóbal	Transport	Sport	Doctor's Office`
+`185	MADRID | Los Rosales	Transport	Track Stadium	Women's Store`
+`196	MADRID | Amposta	Music Venue	Transport	Park`
+
+The three Barcelona neighborhoods I know are very peripheric and poor of social venues, I don't like to live there, I would expect that the ones in Madrid are also similar and not the first choice to enjoy the city.
+If we now go and look at CLUSTER LABEL 3 'Barrios' in Madrid we'll find out:
+
+![Madrid Clustering 10/10/NoEx](https://github.com/claudionanni/Coursera_Capstone/blob/master/Selection_143.png)
+
+Indeed, they are the green dots and they are peripherical.
+This example was chosen to show what you can achieve with an easy to understand type of neighborhood.
+
+
+
+## 5. Discussion
+
+## 6. Conclusion
+
+
