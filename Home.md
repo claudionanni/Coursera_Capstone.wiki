@@ -167,6 +167,7 @@ In particular I have found out that the highly differentiated venues categories 
 *Another very important* decision was based on the characteristics of the specifi cities of Barcelona and Madrid, Supermarket, Bar, Restaurant are by far the most common venues so that removing them is possible to verify the impact of them on the clustering. After many tests I decided to use the algorithm with the aforementioned three categories, this can be changed at any time commenting the instructions in any case.
 While using all the categories also the most present seems to flatten a bit the neighborhoods clustering because most of them contain Supermarket, Restaurant, Bar, in the overall it better describes downtown vs periphery.
 Finally I used the elbow method to try to find the best K for k-means, a value between 7 and 11 seems to be valid and that matches with my hundreds of tests with manual checking of the goodness of the clustering over the city of Barcelona.
+Folium map was used for the visualization.
 
 ## 4. Results
 
@@ -183,4 +184,14 @@ It's not difficult to see that such categories 'flatten' the results by making n
 ### 4.1 Cross-City Clustering and Neighborhood similarities
 
 The outcome of the final clustering shows a map and a list of cluster labels where neighborhoods from different cities are grouped together.
+Altoghoug the algorithm can be improved and the results are possibly not always accurate, it's exciting to have an idea of what neighborhoods could be good to live in or visit based on a starting known city.
  
+`55	BARCELONA | la Dreta de l Eixample	Hotel	Restaurant	Supermarket	Bar	Plaza	Bookstore	Sport	Clothing Store	Beauty Salon	Record Shop`
+`57	BARCELONA | la Font de la Guatlla	Restaurant	Bar	Supermarket	Sport	Art	Hotel	Plaza	Nightclub	Bookstore	Theater`
+`66	BARCELONA | la Salut	Supermarket	Restaurant	Bar	Historic Site	Art	Park	Bakery	Scenic Lookout	Market	Hotel`
+`77	MADRID | Embajadores	Restaurant	Bar	Hotel	Supermarket	Theater	Plaza	Bookstore	Art	Market	Park`
+`80	MADRID | Universidad	Restaurant	Bar	Supermarket	Bookstore	Hotel	Plaza	Theater	Miscellaneous Shop	Art	Diner`
+`81	MADRID | Sol	Restaurant	Hotel	Plaza	Art	Bar	Gourmet Shop	Cosmetics Shop	Theater	Clothing Store	Supermarket`
+`83	MADRID | Acacias	Restaurant	Supermarket	Bar	Sport	Art	Theater	Park	Bookstore	Beer	Beauty Salon`
+`90	MADRID | Adelfas	Restaurant	Supermarket	Bar	Sport	Transport	Hotel	Beer	Multiplex	Gift Shop	Bakery`
+`91	MADRID | Estrella	Bar	Restaurant	Sport	Park	Big Box Store	Pharmacy	Music Venue	Pool	Supermarket	Plaza`
