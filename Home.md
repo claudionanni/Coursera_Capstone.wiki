@@ -164,7 +164,9 @@ This allowed me to understand how the algorithm was close to reality and so poss
 at least in the same Country because there are very similar fundamental characteristics.
 So I ran hundreds of times the k-means clustering over Barcelona to find what was the best way to clean-up the venues data and the values for NumberOfVenues and K.
 In particular I have found out that the highly differentiated venues categories in Foursquare are not only useless but they introduce noise. So the *first and most important intervention* on the Venues data was to group categories. Foursquare has different categories for example for different cusine, so Spanish Restaurant is different from Italian Restaurant and so on. Since we're not looking for restaurant suggestions I think that what most counts is the total number of restaurants in a neighborhood and not the type of cusine, and this is also valid for example for the different type of Fast Food venues, 'Nachos','Chicken','Hotdog','Hamburger' don't really have any relevant role in characterizing a neighborhood, so they were all grouped into the 'Fast Food' category, similar for Supermarket, minimarket, grocery, those are under 'Supermarket' category, and so on.
-*Another very important* decision was based on the characteristics of the specifi cities of Barcelona and Madrid, Supermarket, Bar, Restaurant are by far the most common venues so that removing them is possible without altering the goodness of the clustering and actually improving the neighborhoods characterization, so after many tests I decided to use the algorithm without the aforementioned three categories, this can be undone at any time uncommenting the instructions in any case. Finally I used the elbow method to try to find the best K for k-means, a value between 8 and 12 seems to be valid and that matches with my hundreds of tests with manual checking of the goodness of the clustering over the city of Barcelona.
+*Another very important* decision was based on the characteristics of the specifi cities of Barcelona and Madrid, Supermarket, Bar, Restaurant are by far the most common venues so that removing them is possible to verify the impact of them on the clustering. After many tests I decided to use the algorithm with the aforementioned three categories, this can be changed at any time commenting the instructions in any case.
+While using all the categories also the most present seems to flatten a bit the neighborhoods clustering because most of them contain Supermarket, Restaurant, Bar, in the overall it better describes downtown vs periphery.
+Finally I used the elbow method to try to find the best K for k-means, a value between 7 and 11 seems to be valid and that matches with my hundreds of tests with manual checking of the goodness of the clustering over the city of Barcelona.
 
 ## 4. Results
 
@@ -176,7 +178,7 @@ Checking the clustering at single city level we can see that the location of the
 To see the difference with the same clustering but keeping the three categories of 'Restaurant','Supermarket','Bar' we would get this:
 ![Madrid Clustering](https://github.com/claudionanni/Coursera_Capstone/blob/master/Selection_140.png)
 
-It's not difficult to see that such categories 'flatten' the results by making neighborhoods much more similar than they are(for example one with more parks might still be clustered in the same as another without parks). 
+It's not difficult to see that such categories 'flatten' the results by making neighborhoods much more similar than they are(for example one with more parks might still be clustered in the same as another without parks) but since I tuned the algorithm on a city that I know well, using all the categories better matched the reality (The areas I like or dislike). 
 
 ### 4.1 Cross-City Clustering and Neighborhood similarities
 
