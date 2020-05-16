@@ -188,20 +188,33 @@ Altoghough the algorithm can be improved and the results are possibly not always
 
 As pure example we look at the CLUSTER LABEL 3 obtained with K=10, NumTopVenues=10, No categories excluded:
 
-`CLUSTER LABEL: 3`
-`Neighborhood	1st Most Common Venue	2nd Most Common Venue	3rd Most Common Venue`
+*CLUSTER LABEL: 3*
+Neighborhood	1st Venue	2nd Venue	3rd Venue
+---------------------------------------------------------
 `5	BARCELONA | Ciutat Meridiana	Transport	Plaza	Pharmacy`
+
 `31	BARCELONA | Vallbona	Transport	Sport	Doctor's Office`
+
 `67	BARCELONA | la Teixonera	Transport	Sport	Stadium`
+
 `124	MADRID | Valverde	Transport	Bakery	Women's Store`
+
 `126	MADRID | El Goloso	Transport	Women's Store	Doctor's Office`
+
 `139	MADRID | Cuatro Vientos	Transport	Sport	Park`
+
 `158	MADRID | Palomeras Sureste	Transport	Women's Store	Doctor's Office`
+
 `164	MADRID | Media Legua	Transport	Sport	Big Box Store`
+
 `182	MADRID | Villaverde	Transport	Park	Electronics Store`
+
 `183	MADRID | San Cristóbal	Transport	Sport	Doctor's Office`
+
 `185	MADRID | Los Rosales	Transport	Track Stadium	Women's Store`
+
 `196	MADRID | Amposta	Music Venue	Transport	Park`
+
 
 The three Barcelona neighborhoods I know are very peripheric and poor of social venues, I don't like to live there, I would expect that the ones in Madrid are also similar and not the first choice to enjoy the city.
 If we now go and look at CLUSTER LABEL 3 'Barrios' in Madrid we'll find out:
