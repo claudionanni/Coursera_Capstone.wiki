@@ -165,3 +165,13 @@ at least in the same Country because there are very similar fundamental characte
 So I ran hundreds of times the k-means clustering over Barcelona to find what was the best way to clean-up the venues data and the values for NumberOfVenues and K.
 In particular I have found out that the highly differentiated venues categories in Foursquare are not only useless but they introduce noise. So the *first and most important intervention* on the Venues data was to group categories. Foursquare has different categories for example for different cusine, so Spanish Restaurant is different from Italian Restaurant and so on. Since we're not looking for restaurant suggestions I think that what most counts is the total number of restaurants in a neighborhood and not the type of cusine, and this is also valid for example for the different type of Fast Food venues, 'Nachos','Chicken','Hotdog','Hamburger' don't really have any relevant role in characterizing a neighborhood, so they were all grouped into the 'Fast Food' category, similar for Supermarket, minimarket, grocery, those are under 'Supermarket' category, and so on.
 *Another very important* decision was based on the characteristics of the specifi cities of Barcelona and Madrid, Supermarket, Bar, Restaurant are by far the most common venues so that removing them is possible without altering the goodness of the clustering and actually improving the neighborhoods characterization, so after many tests I decided to use the algorithm without the aforementioned three categories, this can be undone at any time uncommenting the instructions in any case. Finally I used the elbow method to try to find the best K for k-means, a value between 8 and 12 seems to be valid and that matches with my hundreds of tests with manual checking of the goodness of the clustering over the city of Barcelona.
+
+## 4. Results
+
+### 4.1 Single cities
+
+Checking the clustering at single city level we can see that the location of the neighburhood is characterized by the venues type with a good degree of accuracy, the maps show indeed some colors in central areas and different colors in uptown areas, let's see an example for the city of Madrid:
+![Madrid Clustering](https://github.com/claudionanni/Coursera_Capstone/blob/master/Selection_137.png)
+
+The outcome of the final clustering shows a list of cluster labels where neighborhoods from different cities are grouped together, for example:
+ 
