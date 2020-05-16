@@ -164,8 +164,8 @@ This allowed me to understand how the algorithm was close to reality and so poss
 at least in the same Country because there are very similar fundamental characteristics.
 So I ran hundreds of times the k-means clustering over Barcelona to find what was the best way to clean-up the venues data and the values for NumberOfVenues and K.
 In particular I have found out that the highly differentiated venues categories in Foursquare are not only useless but they introduce noise. So the *first and most important intervention* on the Venues data was to group categories. Foursquare has different categories for example for different cusine, so Spanish Restaurant is different from Italian Restaurant and so on. Since we're not looking for restaurant suggestions I think that what most counts is the total number of restaurants in a neighborhood and not the type of cusine, and this is also valid for example for the different type of Fast Food venues, 'Nachos','Chicken','Hotdog','Hamburger' don't really have any relevant role in characterizing a neighborhood, so they were all grouped into the 'Fast Food' category, similar for Supermarket, minimarket, grocery, those are under 'Supermarket' category, and so on.
-*Another very important* decision was based on the characteristics of the specifi cities of Barcelona and Madrid, Supermarket, Bar, Restaurant are by far the most common venues so that removing them is possible to verify the impact of them on the clustering. After many tests I decided to use the algorithm with the aforementioned three categories, this can be changed at any time commenting the instructions in any case.
-While using all the categories also the most present seems to flatten a bit the neighborhoods clustering because most of them contain Supermarket, Restaurant, Bar, in the overall it better describes downtown vs periphery.
+*Another very important* decision was based on the characteristics of the specifi cities of Barcelona and Madrid, Supermarket, Bar, Restaurant are by far the most common venues so that removing them is possible to verify the impact of them on the clustering. Choosing whether or not to use most common categories should be done based on experience and on Country and this can be changed at any time commenting a few instructions in any case.
+While using all the categories also the most present seems to flatten a bit the neighborhoods clustering because most of them contain Supermarket, Restaurant, Bar, in the overall it better describes downtown vs periphery, so it's really a matter of what we want to exalt.
 Finally I used the elbow method to try to find the best K for k-means, a value between 7 and 11 seems to be valid and that matches with my hundreds of tests with manual checking of the goodness of the clustering over the city of Barcelona.
 Folium map was used for the visualization.
 
@@ -179,19 +179,24 @@ Checking the clustering at single city level we can see that the location of the
 To see the difference with the same clustering but keeping the three categories of 'Restaurant','Supermarket','Bar' we would get this:
 ![Madrid Clustering](https://github.com/claudionanni/Coursera_Capstone/blob/master/Selection_140.png)
 
-It's not difficult to see that such categories 'flatten' the results by making neighborhoods much more similar than they are(for example one with more parks might still be clustered in the same as another without parks) but since I tuned the algorithm on a city that I know well, using all the categories better matched the reality (The areas I like or dislike). 
+It's not difficult to see that such categories 'flatten' the results by making neighborhoods much more similar than they are because restaurants for example are the prominent venues in most neighborhoods(for example one with more parks might still be clustered in the same as another without parks) so I suggest to tune the algorithm on a city that you know well. Removing or not most present venues categories is one of the main tuning to do, just keep this in mind.
 
 ### 4.1 Cross-City Clustering and Neighborhood similarities
 
 The outcome of the final clustering shows a map and a list of cluster labels where neighborhoods from different cities are grouped together.
 Altoghoug the algorithm can be improved and the results are possibly not always accurate, it's exciting to have an idea of what neighborhoods could be good to live in or visit based on a starting known city.
  
-`55	BARCELONA | la Dreta de l Eixample	Hotel	Restaurant	Supermarket	Bar	Plaza	Bookstore	Sport	Clothing Store	Beauty Salon	Record Shop`
-`57	BARCELONA | la Font de la Guatlla	Restaurant	Bar	Supermarket	Sport	Art	Hotel	Plaza	Nightclub	Bookstore	Theater`
-`66	BARCELONA | la Salut	Supermarket	Restaurant	Bar	Historic Site	Art	Park	Bakery	Scenic Lookout	Market	Hotel`
-`77	MADRID | Embajadores	Restaurant	Bar	Hotel	Supermarket	Theater	Plaza	Bookstore	Art	Market	Park`
-`80	MADRID | Universidad	Restaurant	Bar	Supermarket	Bookstore	Hotel	Plaza	Theater	Miscellaneous Shop	Art	Diner`
-`81	MADRID | Sol	Restaurant	Hotel	Plaza	Art	Bar	Gourmet Shop	Cosmetics Shop	Theater	Clothing Store	Supermarket`
-`83	MADRID | Acacias	Restaurant	Supermarket	Bar	Sport	Art	Theater	Park	Bookstore	Beer	Beauty Salon`
-`90	MADRID | Adelfas	Restaurant	Supermarket	Bar	Sport	Transport	Hotel	Beer	Multiplex	Gift Shop	Bakery`
-`91	MADRID | Estrella	Bar	Restaurant	Sport	Park	Big Box Store	Pharmacy	Music Venue	Pool	Supermarket	Plaza`
+> CLUSTER LABEL: 3
+> Neighborhood	1st Most Common Venue	2nd Most Common Venue	3rd Most Common Venue
+> 5	BARCELONA | Ciutat Meridiana	Transport	Plaza	Pharmacy
+> 31	BARCELONA | Vallbona	Transport	Sport	Doctor's Office
+> 67	BARCELONA | la Teixonera	Transport	Sport	Stadium
+> 124	MADRID | Valverde	Transport	Bakery	Women's Store
+> 126	MADRID | El Goloso	Transport	Women's Store	Doctor's Office
+> 139	MADRID | Cuatro Vientos	Transport	Sport	Park
+> 158	MADRID | Palomeras Sureste	Transport	Women's Store	Doctor's Office
+> 164	MADRID | Media Legua	Transport	Sport	Big Box Store
+> 182	MADRID | Villaverde	Transport	Park	Electronics Store
+> 183	MADRID | San Cristóbal	Transport	Sport	Doctor's Office
+> 185	MADRID | Los Rosales	Transport	Track Stadium	Women's Store
+> 196	MADRID | Amposta	Music Venue	Transport	Park
