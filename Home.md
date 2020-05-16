@@ -176,7 +176,9 @@ Checking the clustering at single city level we can see that the location of the
 To see the difference with the same clustering but keeping the three categories of 'Restaurant','Supermarket','Bar' we would get this:
 ![Madrid Clustering](https://github.com/claudionanni/Coursera_Capstone/blob/master/Selection_140.png)
 
+It's not difficult to see that such categories 'flatten' the results by making neighborhoods much more similar than they are(for example one with more parks might still be clustered in the same as another without parks). 
 
+### 4.1 Cross-City Clustering and Neighborhood similarities
 
-The outcome of the final clustering shows a list of cluster labels where neighborhoods from different cities are grouped together, for example:
+The outcome of the final clustering shows a map and a list of cluster labels where neighborhoods from different cities are grouped together.
  
