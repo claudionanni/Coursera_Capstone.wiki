@@ -173,5 +173,10 @@ In particular I have found out that the highly differentiated venues categories 
 Checking the clustering at single city level we can see that the location of the neighburhood is characterized by the venues type with a good degree of accuracy, the maps show indeed some colors in central areas and different colors in uptown areas, let's see an example for the city of Madrid:
 ![Madrid Clustering](https://github.com/claudionanni/Coursera_Capstone/blob/master/Selection_137.png)
 
+To see the difference with the same clustering but keeping the three categories of 'Restaurant','Supermarket','Bar' we would get this:
+![Madrid Clustering](https://github.com/claudionanni/Coursera_Capstone/blob/master/Selection_140.png)
+
+
+
 The outcome of the final clustering shows a list of cluster labels where neighborhoods from different cities are grouped together, for example:
  
