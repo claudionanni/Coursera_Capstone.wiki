@@ -222,7 +222,7 @@ The three Barcelona neighborhoods I know are very peripheric and poor of social 
 
 As you can see it's a remote neighborhood in an area that I would not choose to live in.
 I would expect that the ones in Madrid are also similar and not the first choice to enjoy the city.
-If we now go and look at CLUSTER LABEL 3 'Barrios' in Madrid we'll find out:
+If we now go and look at CLUSTER LABEL 4 'Barrios' in Madrid we'll find out:
 
 ![Madrid Clustering 10/10/NoEx](https://github.com/claudionanni/Coursera_Capstone/blob/master/Selection_151.png)
 
