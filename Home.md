@@ -185,6 +185,7 @@ It's not difficult to see that such categories 'flatten' the results by making n
 
 The outcome of the final clustering shows a map and a list of cluster labels where neighborhoods from different cities are grouped together.
 Altoghough the algorithm can be improved and the results are possibly not always accurate, it's exciting to have an idea of what neighborhoods could be good to live in or visit based on a starting known city.
+I have to keep stressing the importance of the tuning of the algorithm on a(or more) well know city.
 
 As pure example we look at the CLUSTER LABEL 3 obtained with K=10, NumTopVenues=10, No categories excluded:
 
@@ -224,10 +225,46 @@ If we now go and look at CLUSTER LABEL 3 'Barrios' in Madrid we'll find out:
 Indeed, they are the green dots and they are peripherical.
 This example was chosen to show what you can achieve with an easy to understand type of neighborhood.
 
+On the opposite if I look at some neighborhoods I like in Barcelona I'd expect to find in the same cluster label neighborhoods of Madrid that I might like. 
 
+For example looking at the Sagrada Familia neighborhood I like in Barcelona:
+
+`64	BARCELONA | la Sagrada Família	Hotel`
+`72	BARCELONA | la Vila Olímpica del Poblenou	Hotel`
+`74	BARCELONA | les Corts	Hotel`
+`75	BARCELONA | les Tres Torres	Hotel`
+`77	MADRID | Embajadores	Hotel`
+`78	MADRID | Cortes	Hotel`
+`79	MADRID | Justicia	Hotel`
+`80	MADRID | Universidad	Bookstore`
+`81	MADRID | Sol	Hotel`
+`88	MADRID | Atocha	Hotel`
+
+I find that others neighborhoods of Barcelona are possibly similar (and I can confirm for some of them),
+and I hope that the MADRID ones can have similar characteristics.
+
+In this graph Sagrada Familia is blue:
+
+![Barcelona Cluster](https://github.com/claudionanni/Coursera_Capstone/blob/master/Selection_147.png)
+
+Vaguely the 'blue' neighborhoods are more central(keep in mind we're only using venues category for clustering in this proof-of-concept algorithm), let's see if that holds for Madrid too:
+
+![Barcelona Cluster](https://github.com/claudionanni/Coursera_Capstone/blob/master/Selection_148.png)
+
+As we can see it looks like there is some relationship between venues categories and city areas.
+I think that once we have proved the idea that we can find some relationship among neighborhoods of different cities using k-means clustering it's really exciting to go and refine the algorithm to be more and more precise.
 
 ## 5. Discussion
 
+As a remote worker I've found myself traveling in different cities having no idea on what areas I was going to rent a flat or a room. Usually you spend hours if not days searching for info on the areas of the city as I care to know what kind of area I'm going to stay especially when I don't know the city at all. 
+This project is far from a finite product that allows one to find a neighborhood of his liking, 
+nevertheless I think the idea is here the important element.
+Once the algorithm is refined maybe by adding other datasets along with venues like average house prices it could be a valid enhancement in real estate and renting portals.
+As of now I'm not aware of any such portal with this functionality.
+Imagine you're searching for a rental flat in a new city, you may add in the filters the names of the neighborhoods of another city you know well(like your hometown) as further filter to be sure you'll like the area.
+
+
 ## 6. Conclusion
 
-
+I truly believe this project might be of real interest of some house selling/renting portals and even hotel booking companies. Adding this kind of filter could even increase the conversion rate of bookings.
+In case anyone is interested and wants to discuss this further is more than welcome to contact me.
