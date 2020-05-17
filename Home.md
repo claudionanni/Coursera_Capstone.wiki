@@ -217,13 +217,16 @@ Neighborhood	1st Venue	2nd Venue	3rd Venue
 `196	MADRID | Amposta,	Music Venue,	Transport,	Park`
 
 
-The three Barcelona neighborhoods I know are very peripheric and poor of social venues, I don't like to live there, I would expect that the ones in Madrid are also similar and not the first choice to enjoy the city.
+The three Barcelona neighborhoods I know are very peripheric and poor of social venues, I don't like to live there, for example let's have a look at Ciutat Meridiana:
+![Barcelona - Ciutat Meridiana](https://github.com/claudionanni/Coursera_Capstone/blob/master/Selection_149.png)
+
+As you can see it's a remote neighborhood in an area that I would not choose to live in.
+I would expect that the ones in Madrid are also similar and not the first choice to enjoy the city.
 If we now go and look at CLUSTER LABEL 3 'Barrios' in Madrid we'll find out:
 
 ![Madrid Clustering 10/10/NoEx](https://github.com/claudionanni/Coursera_Capstone/blob/master/Selection_143.png)
 
 Indeed, they are the green dots and they are peripherical.
-This example was chosen to show what you can achieve with an easy to understand type of neighborhood.
 
 On the opposite if I look at some neighborhoods I like in Barcelona I'd expect to find in the same cluster label neighborhoods of Madrid that I might like. 
 
