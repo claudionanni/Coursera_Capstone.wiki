@@ -189,7 +189,7 @@ I have to keep stressing the importance of the tuning of the algorithm on a(or m
 
 As pure example we look at the CLUSTER LABEL 3 obtained with K=10, NumTopVenues=10, No categories excluded:
 
-*CLUSTER LABEL: 3*
+*CLUSTER LABEL: 4*
 Neighborhood	1st Venue	2nd Venue	3rd Venue
 
 `5	BARCELONA | Ciutat Meridiana,	Transport,	Plaza,	Pharmacy`
@@ -218,13 +218,13 @@ Neighborhood	1st Venue	2nd Venue	3rd Venue
 
 
 The three Barcelona neighborhoods I know are very peripheric and poor of social venues, I don't like to live there, for example let's have a look at Ciutat Meridiana:
-![Barcelona - Ciutat Meridiana](https://github.com/claudionanni/Coursera_Capstone/blob/master/Selection_150.png)
+![Barcelona - Ciutat Meridiana](https://github.com/claudionanni/Coursera_Capstone/blob/master/Selection_149.png)
 
 As you can see it's a remote neighborhood in an area that I would not choose to live in.
 I would expect that the ones in Madrid are also similar and not the first choice to enjoy the city.
 If we now go and look at CLUSTER LABEL 3 'Barrios' in Madrid we'll find out:
 
-![Madrid Clustering 10/10/NoEx](https://github.com/claudionanni/Coursera_Capstone/blob/master/Selection_143.png)
+![Madrid Clustering 10/10/NoEx](https://github.com/claudionanni/Coursera_Capstone/blob/master/Selection_151.png)
 
 Indeed, they are the green dots and they are peripherical.
 
