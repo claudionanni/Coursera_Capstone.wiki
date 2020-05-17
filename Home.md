@@ -218,7 +218,7 @@ Neighborhood	1st Venue	2nd Venue	3rd Venue
 
 
 The three Barcelona neighborhoods I know are very peripheric and poor of social venues, I don't like to live there, for example let's have a look at Ciutat Meridiana:
-![Barcelona - Ciutat Meridiana](https://github.com/claudionanni/Coursera_Capstone/blob/master/Selection_149.png)
+![Barcelona - Ciutat Meridiana](https://github.com/claudionanni/Coursera_Capstone/blob/master/Selection_150.png)
 
 As you can see it's a remote neighborhood in an area that I would not choose to live in.
 I would expect that the ones in Madrid are also similar and not the first choice to enjoy the city.
